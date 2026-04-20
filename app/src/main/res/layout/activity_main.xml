@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="#26C6DA">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Movies 2.0"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="@drawable/shape"
+        android:textSize="60sp"
+        android:textAlignment="center"
+        android:fontFamily="sans-serif-condensed-medium" />
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign Up"
+        android:fontFamily="casual"
+        android:textStyle="bold"
+        android:backgroundTint="#2979FF"
+        android:layout_marginTop="20dp"
+        android:padding="10dp"
+        android:id="@+id/signup"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign In"
+        android:textStyle="bold"
+        android:fontFamily="casual"
+        android:backgroundTint="#2979FF"
+        android:layout_marginTop="5dp"
+        android:padding="10dp"
+        android:id="@+id/signin"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About Us"
+        android:id="@+id/about"
+        android:fontFamily="casual"
+        android:textStyle="bold"
+        android:backgroundTint="#2979FF"
+        android:layout_marginTop="5dp"
+        android:padding="10dp"/>
+
+<!--    create a search edittext -->
+<EditText
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Search products..."/>
+
+<!--    progress bar goes here-->
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressbar"/>
+
+<!--    recycler view goes here-->
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/recyclerview"
+        tools:listitem="@layout/single_item"/>
+
+</LinearLayout>
